@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teclado</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="lienzo">
+      <section class="diseno" aria-label="Maqueta del teclado">
+        <div class="teclado" role="group" aria-label="Teclado numérico">
+          <button class="tecla tecla--circulo" type="button" data-valor="1">
+            <span class="tecla__numero">1</span>
+          </button>
+          <button class="tecla tecla--circulo" type="button" data-valor="2">
+            <span class="tecla__numero">2</span>
+            <span class="tecla__letras">ABC</span>
+          </button>
+          <button class="tecla tecla--circulo" type="button" data-valor="3">
+            <span class="tecla__numero">3</span>
+            <span class="tecla__letras">DEF</span>
+          </button>
+
+          <button class="tecla tecla--circulo" type="button" data-valor="4">
+            <span class="tecla__numero">4</span>
+            <span class="tecla__letras">GHI</span>
+          </button>
+          <button class="tecla tecla--circulo" type="button" data-valor="5">
+            <span class="tecla__numero">5</span>
+            <span class="tecla__letras">JKL</span>
+          </button>
+          <button class="tecla tecla--circulo" type="button" data-valor="6">
+            <span class="tecla__numero">6</span>
+            <span class="tecla__letras">MNO</span>
+          </button>
+
+          <button class="tecla tecla--circulo" type="button" data-valor="7">
+            <span class="tecla__numero">7</span>
+            <span class="tecla__letras">PQRS</span>
+          </button>
+          <button class="tecla tecla--circulo" type="button" data-valor="8">
+            <span class="tecla__numero">8</span>
+            <span class="tecla__letras">TUV</span>
+          </button>
+          <button class="tecla tecla--circulo" type="button" data-valor="9">
+            <span class="tecla__numero">9</span>
+            <span class="tecla__letras">WXYZ</span>
+          </button>
+
+          <button class="tecla tecla--circulo tecla--roja" type="button" aria-label="Botón rojo" data-valor="rojo"></button>
+          <button class="tecla tecla--circulo" type="button" data-valor="0">
+            <span class="tecla__numero">0</span>
+          </button>
+          <button class="tecla tecla--circulo" type="button" data-valor="R">
+            <span class="tecla__numero">R</span>
+          </button>
+        </div>
+
+        <button class="boton-grande" type="button" aria-label="Botón grande verde"></button>
+
+        <input type="text" class="pantalla" readonly aria-label="Pantalla" value="" />
+        
+        <div class="historial" aria-label="Historial de llamadas"></div>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
