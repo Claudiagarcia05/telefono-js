@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mando de TV</title>
+    <link rel="stylesheet" href="remoto.css" />
+  </head>
+  <body>
+    <main class="lienzo">
+      <section class="diseno" aria-label="Mando de TV">
+        <div class="remoto" role="group" aria-label="Mando de televisión">
+          
+          <!-- Botón de Poder (rojo) -->
+          <button class="btn-poder" type="button" data-accion="poder" aria-label="Encender/Apagar"></button>
+          
+          <!-- Display y Medidor de Volumen -->
+          <div class="display-area">
+            <div class="display" id="canal">1</div>
+            <div class="volumen-display" id="volumen-display">
+              <div class="volumen-barra">
+                <div class="volumen-relleno" id="volumen-relleno"></div>
+              </div>
+              <p class="volumen-texto" id="volumen-texto">50%</p>
+            </div>
+          </div>
+          
+          <!-- Botones de navegación cruciforme -->
+          <div class="navegacion">
+            <button class="btn-nav btn-nav--arriba" type="button" data-accion="arriba" aria-label="Arriba"></button>
+            <div class="nav-horizontal">
+              <button class="btn-nav btn-nav--izq" type="button" data-accion="izq" aria-label="Izquierda"></button>
+              <button class="btn-nav btn-nav--ok" type="button" data-accion="ok" aria-label="Aceptar">OK</button>
+              <button class="btn-nav btn-nav--der" type="button" data-accion="der" aria-label="Derecha"></button>
+            </div>
+            <button class="btn-nav btn-nav--abajo" type="button" data-accion="abajo" aria-label="Abajo"></button>
+          </div>
+          
+          <!-- Botones numéricos -->
+          <div class="numeros">
+            <button class="btn-numero" type="button" data-numero="1">1</button>
+            <button class="btn-numero" type="button" data-numero="2">2</button>
+            <button class="btn-numero" type="button" data-numero="3">3</button>
+            
+            <button class="btn-numero" type="button" data-numero="4">4</button>
+            <button class="btn-numero" type="button" data-numero="5">5</button>
+            <button class="btn-numero" type="button" data-numero="6">6</button>
+            
+            <button class="btn-numero" type="button" data-numero="7">7</button>
+            <button class="btn-numero" type="button" data-numero="8">8</button>
+            <button class="btn-numero" type="button" data-numero="9">9</button>
+            
+            <div class="fila-cero">
+              <button class="btn-numero" type="button" data-numero="0">0</button>
+            </div>
+          </div>
+          
+          <!-- Controles (Volumen y Canales) -->
+          <div class="controles">
+            <div class="grupo-control">
+              <p class="etiqueta">VOL</p>
+              <button class="btn-control" type="button" data-accion="vol-mas" aria-label="Volumen más">+</button>
+              <button class="btn-control" type="button" data-accion="vol-menos" aria-label="Volumen menos">-</button>
+            </div>
+            <div class="grupo-control">
+              <p class="etiqueta">CH</p>
+              <button class="btn-control" type="button" data-accion="canal-mas" aria-label="Canal siguiente">+</button>
+              <button class="btn-control" type="button" data-accion="canal-menos" aria-label="Canal anterior">-</button>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+    </main>
+    
+    <script src="remoto.js"></script>
+  </body>
+</html>
