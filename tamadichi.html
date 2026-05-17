@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamadichi</title>
+  <link rel="stylesheet" href="tamadichi.css">
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <h1 class="titulo">Tamadichi</h1>
+      <p class="subtitulo">Cuida a tu mascota virtual</p>
+
+      <div class="pantalla">
+        <div id="mascota" class="mascota">(o^.^o)</div>
+        <div class="estado-linea">
+          <span id="estado">Estoy feliz</span>
+          <span id="edad">Edad: 0</span>
+        </div>
+      </div>
+
+      <div class="barras">
+        <label>Hambre
+          <div class="barra"><div id="hambreBar" class="relleno hambre"></div></div>
+        </label>
+        <label>Energía
+          <div class="barra"><div id="energiaBar" class="relleno energia"></div></div>
+        </label>
+        <label>Felicidad
+          <div class="barra"><div id="felicidadBar" class="relleno felicidad"></div></div>
+        </label>
+        <label>Higiene
+          <div class="barra"><div id="higieneBar" class="relleno higiene"></div></div>
+        </label>
+        <label>Salud
+          <div class="barra"><div id="saludBar" class="relleno salud"></div></div>
+        </label>
+      </div>
+
+      <div class="acciones">
+        <button data-accion="alimentar">Alimentar</button>
+        <button data-accion="jugar">Jugar</button>
+        <button data-accion="dormir">Dormir</button>
+        <button data-accion="limpiar">Limpiar</button>
+        <button data-accion="medicar">Medicar</button>
+        <button id="reiniciar" class="secundario">Reiniciar</button>
+      </div>
+
+      <p id="mensaje" class="mensaje">Consejo: no lo descuides demasiado.</p>
+    </section>
+  </main>
+
+  <script src="tamadichi.js"></script>
+</body>
+</html>

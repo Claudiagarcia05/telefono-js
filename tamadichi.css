@@ -1,0 +1,158 @@
+:root {
+  --bg-1: #e8fff4;
+  --bg-2: #d5e9ff;
+  --card: #fdfdfc;
+  --text: #213235;
+  --accent: #ff7a59;
+  --accent-2: #3db39e;
+  --danger: #de4b55;
+  --shadow: rgba(33, 50, 53, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 15% 20%, #ffffff, transparent 40%),
+              radial-gradient(circle at 80% 80%, #ffffff, transparent 38%),
+              linear-gradient(130deg, var(--bg-1), var(--bg-2));
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: min(540px, 100%);
+  background: var(--card);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 16px 36px var(--shadow);
+}
+
+.titulo {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitulo {
+  margin: 4px 0 18px;
+  opacity: 0.8;
+}
+
+.pantalla {
+  background: #eefbf7;
+  border: 2px solid #cde9de;
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+.mascota {
+  text-align: center;
+  font-size: clamp(2rem, 8vw, 3.5rem);
+  line-height: 1.2;
+  animation: flotar 2.2s ease-in-out infinite;
+}
+
+.estado-linea {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.barras {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+.barra {
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  background: #dfe9ec;
+  overflow: hidden;
+}
+
+.relleno {
+  height: 100%;
+  width: 100%;
+  transition: width 0.25s ease;
+}
+
+.hambre { background: #ffa157; }
+.energia { background: #5bc0ff; }
+.felicidad { background: #ffcf40; }
+.higiene { background: #79d88f; }
+.salud { background: #ff6373; }
+
+.acciones {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--accent);
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+button:hover {
+  filter: brightness(1.03);
+}
+
+button:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.secundario {
+  background: var(--accent-2);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  filter: grayscale(0.5);
+  opacity: 0.6;
+}
+
+.mensaje {
+  margin: 14px 2px 0;
+  min-height: 1.4em;
+  font-weight: 600;
+}
+
+@keyframes flotar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@media (max-width: 520px) {
+  .acciones {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
